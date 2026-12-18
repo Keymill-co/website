@@ -5,17 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Keymill — AI-first software for homebuilders</title>
 <meta name="description" content="Keymill builds mAInframe, AI-powered dashboard reporting for homebuilders.">
-<meta name="theme-color" content="#07090c">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2307090c'/%3E%3Cpath d='M10 8v16M10 16l9-8M13.5 13l7.5 11' stroke='%2336e3a1' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#0b0b16">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%2314142b'/%3E%3Cg fill='%239a9bff'%3E%3Cpath fill-rule='evenodd' d='M29 31 a21 21 0 1 0 42 0 a21 21 0 1 0 -42 0 Z M34 31 a16 16 0 1 1 32 0 a16 16 0 1 1 -32 0 Z'/%3E%3Ccircle cx='50' cy='31' r='6'/%3E%3Crect x='50.00' y='29.20' width='18.50' height='3.60' transform='rotate%2890.00 50 31%29'/%3E%3Crect x='50.00' y='29.20' width='18.50' height='3.60' transform='rotate%28150.00 50 31%29'/%3E%3Crect x='50.00' y='29.20' width='18.50' height='3.60' transform='rotate%28210.00 50 31%29'/%3E%3Crect x='50.00' y='29.20' width='18.50' height='3.60' transform='rotate%28270.00 50 31%29'/%3E%3Crect x='50.00' y='29.20' width='18.50' height='3.60' transform='rotate%28330.00 50 31%29'/%3E%3Crect x='50.00' y='29.20' width='18.50' height='3.60' transform='rotate%28390.00 50 31%29'/%3E%3Crect x='68.50' y='28.25' width='11.50' height='5.50' transform='rotate%2890.00 50 31%29'/%3E%3Crect x='68.50' y='28.25' width='11.50' height='5.50' transform='rotate%28126.00 50 31%29'/%3E%3Crect x='68.50' y='28.25' width='11.50' height='5.50' transform='rotate%28162.00 50 31%29'/%3E%3Crect x='68.50' y='28.25' width='11.50' height='5.50' transform='rotate%28198.00 50 31%29'/%3E%3Crect x='68.50' y='28.25' width='11.50' height='5.50' transform='rotate%28234.00 50 31%29'/%3E%3Crect x='68.50' y='28.25' width='11.50' height='5.50' transform='rotate%28270.00 50 31%29'/%3E%3Crect x='68.50' y='28.25' width='11.50' height='5.50' transform='rotate%28306.00 50 31%29'/%3E%3Crect x='68.50' y='28.25' width='11.50' height='5.50' transform='rotate%28342.00 50 31%29'/%3E%3Crect x='68.50' y='28.25' width='11.50' height='5.50' transform='rotate%28378.00 50 31%29'/%3E%3Crect x='68.50' y='28.25' width='11.50' height='5.50' transform='rotate%28414.00 50 31%29'/%3E%3Cpath d='M43 52 H57 V68 H70 V76 H62 V82 H70 V90 H57 V99 H43 Z'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/geist-sans@5/400.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/geist-sans@5/500.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/geist-sans@5/600.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/geist-mono@5/400.css">
 <style>
   :root{
-    --bg:#07090c; --bg-2:#0c1015; --panel:#10151c; --line:rgba(255,255,255,.08); --line-2:rgba(255,255,255,.14);
+    --bg:#0b0b16; --bg-2:#0c1015; --panel:#10151c; --line:rgba(255,255,255,.08); --line-2:rgba(255,255,255,.14);
     --text:#eef2f6; --muted:#8b96a5; --dim:#5b6573;
-    --accent:#36e3a1; --accent-2:#5aa9ff;
+    --accent:#9a9bff; --accent-2:#5aa9ff;
     --sans:"Geist Sans",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
     --mono:"Geist Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
   }
@@ -31,13 +31,13 @@
     background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
     background-size:64px 64px;mask-image:radial-gradient(ellipse 80% 60% at 50% 0%,#000 30%,transparent 75%);opacity:.55}
   .bg::after{content:"";position:absolute;left:50%;top:-320px;width:1100px;height:700px;transform:translateX(-50%);
-    background:radial-gradient(closest-side,rgba(54,227,161,.18),rgba(90,169,255,.10) 50%,transparent 75%);filter:blur(20px)}
+    background:radial-gradient(closest-side,rgba(154,155,255,.18),rgba(90,169,255,.10) 50%,transparent 75%);filter:blur(20px)}
 
   /* nav */
   header{position:sticky;top:0;z-index:10;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:rgba(7,9,12,.6);border-bottom:1px solid var(--line)}
   header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
   .brand{display:flex;align-items:center;gap:10px;font-weight:600;font-size:17px;letter-spacing:-.01em}
-  .brand svg{width:26px;height:26px}
+  .brand .logo{height:34px;width:auto;display:block}
   nav{display:flex;align-items:center;gap:28px;font-size:14px;color:var(--muted)}
   nav a:hover{color:var(--text)}
   .btn{display:inline-flex;align-items:center;gap:8px;font-weight:500;font-size:14px;border-radius:999px;padding:10px 18px;transition:all .2s ease}
@@ -60,7 +60,7 @@
 
   /* dashboard visual */
   .shot{margin:84px auto 0;max-width:1000px;border-radius:18px;padding:1px;
-    background:linear-gradient(180deg,rgba(255,255,255,.18),rgba(255,255,255,.02));box-shadow:0 40px 120px -30px rgba(54,227,161,.25)}
+    background:linear-gradient(180deg,rgba(255,255,255,.18),rgba(255,255,255,.02));box-shadow:0 40px 120px -30px rgba(154,155,255,.25)}
   .shot-in{border-radius:17px;background:var(--bg-2);overflow:hidden}
   .bar{display:flex;align-items:center;gap:8px;padding:14px 18px;border-bottom:1px solid var(--line)}
   .bar i{width:10px;height:10px;border-radius:50%;background:#1d242d;display:block}
@@ -74,7 +74,7 @@
   .kpi{border:1px solid var(--line);border-radius:12px;padding:14px;background:var(--panel)}
   .kpi small{display:block;font-size:11px;color:var(--dim);font-family:var(--mono);letter-spacing:.04em;text-transform:uppercase}
   .kpi .ph{height:18px;width:60%;border-radius:5px;background:linear-gradient(90deg,#2a333e,#1a2028);margin-top:10px}
-  .kpi .tr{height:6px;width:40%;border-radius:4px;background:rgba(54,227,161,.45);margin-top:10px}
+  .kpi .tr{height:6px;width:40%;border-radius:4px;background:rgba(154,155,255,.45);margin-top:10px}
   .chart{border:1px solid var(--line);border-radius:12px;background:var(--panel);padding:18px;position:relative;overflow:hidden}
   .chart svg{width:100%;height:100%;min-height:200px;display:block}
 
@@ -87,7 +87,7 @@
   .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:56px}
   .card{border:1px solid var(--line);border-radius:16px;padding:28px;background:linear-gradient(180deg,rgba(255,255,255,.03),rgba(255,255,255,0));transition:border-color .2s ease,transform .2s ease}
   .card:hover{border-color:var(--line-2);transform:translateY(-2px)}
-  .icon{width:40px;height:40px;border-radius:10px;display:grid;place-items:center;background:rgba(54,227,161,.1);border:1px solid rgba(54,227,161,.25);margin-bottom:22px}
+  .icon{width:40px;height:40px;border-radius:10px;display:grid;place-items:center;background:rgba(154,155,255,.1);border:1px solid rgba(154,155,255,.25);margin-bottom:22px}
   .icon svg{width:20px;height:20px;stroke:var(--accent);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
   .card h3{font-size:18px;font-weight:600;letter-spacing:-.01em}
   .card p{color:var(--muted);font-size:15px;margin-top:8px}
@@ -128,10 +128,7 @@
 
 <header>
   <div class="wrap">
-    <a class="brand" href="#" aria-label="Keymill home">
-      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#10151c" stroke="rgba(255,255,255,.14)"/><path d="M10 8v16M10 16l9-8M13.5 13l7.5 11" stroke="#36e3a1" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
-      Keymill
-    </a>
+    <a class="brand" href="#" aria-label="Keymill home"><svg class="logo" viewBox="0 0 411.29 112.00" role="img" aria-label="Keymill"><g transform="translate(6,6)"><g fill="#9a9bff"><path fill-rule="evenodd" d="M29 31 a21 21 0 1 0 42 0 a21 21 0 1 0 -42 0 Z M34 31 a16 16 0 1 1 32 0 a16 16 0 1 1 -32 0 Z"/><circle cx="50" cy="31" r="6"/><rect x="50.00" y="29.20" width="18.50" height="3.60" transform="rotate(90.00 50 31)"/><rect x="50.00" y="29.20" width="18.50" height="3.60" transform="rotate(150.00 50 31)"/><rect x="50.00" y="29.20" width="18.50" height="3.60" transform="rotate(210.00 50 31)"/><rect x="50.00" y="29.20" width="18.50" height="3.60" transform="rotate(270.00 50 31)"/><rect x="50.00" y="29.20" width="18.50" height="3.60" transform="rotate(330.00 50 31)"/><rect x="50.00" y="29.20" width="18.50" height="3.60" transform="rotate(390.00 50 31)"/><rect x="68.50" y="28.25" width="11.50" height="5.50" transform="rotate(90.00 50 31)"/><rect x="68.50" y="28.25" width="11.50" height="5.50" transform="rotate(126.00 50 31)"/><rect x="68.50" y="28.25" width="11.50" height="5.50" transform="rotate(162.00 50 31)"/><rect x="68.50" y="28.25" width="11.50" height="5.50" transform="rotate(198.00 50 31)"/><rect x="68.50" y="28.25" width="11.50" height="5.50" transform="rotate(234.00 50 31)"/><rect x="68.50" y="28.25" width="11.50" height="5.50" transform="rotate(270.00 50 31)"/><rect x="68.50" y="28.25" width="11.50" height="5.50" transform="rotate(306.00 50 31)"/><rect x="68.50" y="28.25" width="11.50" height="5.50" transform="rotate(342.00 50 31)"/><rect x="68.50" y="28.25" width="11.50" height="5.50" transform="rotate(378.00 50 31)"/><rect x="68.50" y="28.25" width="11.50" height="5.50" transform="rotate(414.00 50 31)"/><path d="M43 52 H57 V68 H70 V76 H62 V82 H70 V90 H57 V99 H43 Z"/></g></g><path fill="#f3f4f6" transform="translate(132.00,78.00)" d="M5.622222222222222 0.0 5.703703703703703 -58.666666666666664H16.948148148148146V-22.814814814814813L31.859259259259257 -43.99999999999999H45.548148148148144L29.659259259259258 -21.999999999999996L46.6074074074074 0.0H32.18518518518518L16.948148148148146 -21.185185185185183V0.0ZM68.68888888888888 1.222222222222222Q61.925925925925924 1.222222222222222 56.77222222222222 -1.6907407407407407Q51.61851851851851 -4.603703703703704 48.70555555555555 -9.716666666666667Q45.79259259259259 -14.829629629629629 45.79259259259259 -21.429629629629627Q45.79259259259259 -28.64074074074074 48.644444444444446 -33.977777777777774Q51.49629629629629 -39.31481481481481 56.507407407407406 -42.26851851851852Q61.51851851851852 -45.22222222222222 68.03703703703704 -45.22222222222222Q74.96296296296296 -45.22222222222222 79.8111111111111 -41.96296296296296Q84.65925925925924 -38.7037037037037 86.98148148148147 -32.79629629629629Q89.30370370370369 -26.888888888888886 88.61111111111111 -18.9037037037037H77.65185185185184V-22.977777777777774Q77.65185185185184 -29.699999999999996 75.51296296296296 -32.6537037037037Q73.37407407407407 -35.60740740740741 68.52592592592592 -35.60740740740741Q62.86296296296296 -35.60740740740741 60.19444444444444 -32.16481481481481Q57.525925925925925 -28.722222222222218 57.525925925925925 -21.999999999999996Q57.525925925925925 -15.848148148148146 60.19444444444444 -12.487037037037036Q62.86296296296296 -9.125925925925925 68.03703703703704 -9.125925925925925Q71.29629629629629 -9.125925925925925 73.61851851851851 -10.55185185185185Q75.94074074074074 -11.977777777777776 77.16296296296295 -14.666666666666666L88.24444444444444 -11.488888888888887Q85.75925925925925 -5.459259259259259 80.40185185185184 -2.1185185185185182Q75.04444444444444 1.222222222222222 68.68888888888888 1.222222222222222ZM54.1037037037037 -18.9037037037037V-27.13333333333333H83.27407407407406V-18.9037037037037ZM100.95555555555555 19.555555555555554 109.42962962962962 -3.748148148148148 109.59259259259258 3.096296296296296 90.44444444444443 -43.99999999999999H101.93333333333332L114.8074074074074 -10.674074074074072H112.19999999999999L124.99259259259259 -43.99999999999999H136.07407407407408L111.22222222222221 19.555555555555554ZM192.29629629629628 0.0V-25.99259259259259Q192.29629629629628 -30.351851851851848 190.23888888888888 -32.77592592592592Q188.18148148148146 -35.199999999999996 184.55555555555554 -35.199999999999996Q182.23333333333332 -35.199999999999996 180.5222222222222 -34.12037037037037Q178.8111111111111 -33.04074074074074 177.85370370370367 -31.105555555555554Q176.89629629629627 -29.170370370370367 176.89629629629627 -26.644444444444442L172.25185185185182 -29.740740740740737Q172.25185185185182 -34.26296296296296 174.39074074074074 -37.72592592592592Q176.52962962962962 -41.18888888888888 180.13518518518518 -43.12407407407407Q183.74074074074073 -45.05925925925926 188.14074074074074 -45.05925925925926Q195.67777777777775 -45.05925925925926 199.52777777777777 -40.59814814814814Q203.37777777777777 -36.13703703703703 203.37777777777777 -28.925925925925924V0.0ZM139.25185185185185 0.0V-43.99999999999999H149.02962962962962V-29.41481481481481H150.4148148148148V0.0ZM165.8148148148148 0.0V-25.99259259259259Q165.8148148148148 -30.351851851851848 163.7574074074074 -32.77592592592592Q161.7 -35.199999999999996 158.07407407407408 -35.199999999999996Q154.6111111111111 -35.199999999999996 152.51296296296294 -32.81666666666666Q150.4148148148148 -30.43333333333333 150.4148148148148 -26.644444444444442L145.77037037037036 -29.9037037037037Q145.77037037037036 -34.22222222222222 147.92962962962963 -37.644444444444446Q150.08888888888887 -41.06666666666666 153.73518518518517 -43.062962962962956Q157.38148148148147 -45.05925925925926 161.90370370370368 -45.05925925925926Q167.07777777777775 -45.05925925925926 170.39814814814815 -42.85925925925926Q173.71851851851852 -40.65925925925926 175.3074074074074 -36.99259259259259Q176.89629629629627 -33.32592592592592 176.89629629629627 -28.925925925925924V0.0ZM212.3407407407407 -50.11111111111111V-59.888888888888886H223.4222222222222V-50.11111111111111ZM212.3407407407407 0.0V-43.99999999999999H223.4222222222222V0.0ZM234.01481481481477 0.0V-59.888888888888886H245.09629629629626V0.0ZM255.68888888888884 0.0V-59.888888888888886H266.77037037037036V0.0Z"/></svg></a>
     <nav>
       <a class="link" href="#mainframe">mAInframe</a>
       <a class="link" href="#contact">Contact</a>
@@ -167,11 +164,11 @@
             <div class="chart">
               <svg viewBox="0 0 600 220" preserveAspectRatio="none">
                 <defs>
-                  <linearGradient id="fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#36e3a1" stop-opacity=".35"/><stop offset="1" stop-color="#36e3a1" stop-opacity="0"/></linearGradient>
+                  <linearGradient id="fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9a9bff" stop-opacity=".35"/><stop offset="1" stop-color="#9a9bff" stop-opacity="0"/></linearGradient>
                 </defs>
                 <g stroke="rgba(255,255,255,.06)"><line x1="0" y1="55" x2="600" y2="55"/><line x1="0" y1="110" x2="600" y2="110"/><line x1="0" y1="165" x2="600" y2="165"/></g>
                 <path d="M0 170 C60 160 90 140 150 138 S240 150 300 112 S400 70 450 78 S540 40 600 30 L600 220 L0 220 Z" fill="url(#fill)"/>
-                <path d="M0 170 C60 160 90 140 150 138 S240 150 300 112 S400 70 450 78 S540 40 600 30" fill="none" stroke="#36e3a1" stroke-width="2.5"/>
+                <path d="M0 170 C60 160 90 140 150 138 S240 150 300 112 S400 70 450 78 S540 40 600 30" fill="none" stroke="#9a9bff" stroke-width="2.5"/>
                 <path d="M0 190 C80 185 120 175 180 172 S280 168 330 150 S430 132 480 128 S560 110 600 104" fill="none" stroke="#5aa9ff" stroke-width="2" stroke-dasharray="5 6" opacity=".8"/>
               </svg>
             </div>
@@ -247,7 +244,7 @@
 <footer>
   <div class="wrap">
     <span>&copy; 2026 Keymill. All rights reserved.</span>
-    <span>keymill.co</span>
+    <span>Unlocking your future. &middot; keymill.co</span>
   </div>
 </footer>
 </body>
